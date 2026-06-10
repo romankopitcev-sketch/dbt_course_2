@@ -1,4 +1,4 @@
-Welcome to your new dbt project!
+Welcome to your new dbt project for dbt course stepik.org/lesson/1736536!
 
 ### Using the starter project
 
